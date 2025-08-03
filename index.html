@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Convite de Aniversário</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #ffe0ec, #ffe6f0);
+      text-align: center;
+    }
+
+    h1 {
+      color: #d6006e;
+      font-size: 2.5rem;
+      margin-top: 30px;
+      font-family: 'Brush Script MT', cursive;
+    }
+
+    .carousel-container {
+      width: 100%;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    .carousel-wrapper {
+      display: flex;
+      transition: transform 0.8s ease-in-out;
+      width: fit-content;
+    }
+
+    .carousel-item {
+      width: 250px;
+      height: 300px;
+      margin: 0 10px;
+      background-color: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      flex-shrink: 0;
+    }
+
+    .carousel-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    #botao-confirmar {
+      margin: 50px auto 20px auto;
+      padding: 15px 30px;
+      font-size: 1rem;
+      background-color: #ff5fa2;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    #botao-confirmar:hover {
+      transform: scale(1.05);
+    }
+
+    #convite {
+      display: none;
+      margin: 40px auto;
+      max-width: 700px;
+      font-size: 1.2rem;
+      background-color: #ffffffcc;
+      padding: 25px;
+      border-radius: 10px;
+      color: #333;
+      text-align: left;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>25 primaveras da Camila</h1>
+
+  <div class="carousel-container">
+    <div class="carousel-wrapper" id="carousel">
+      <!-- Imagens duplicadas para efeito de loop -->
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.39.33_23523e7f.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.52_f22724d5.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.52_6bc69bcd.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.49_3bece693.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.51_4667a15c.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.51_1170a5d3.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.50_b4a0a81f.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.50_afa79a6a.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.50_727df8dd.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.50_46b86191.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.49_b2fc5212.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.49_8568b74f.jpg" alt="Foto" /></div>
+
+      <!-- Duplicação para looping -->
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.39.33_23523e7f.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.52_f22724d5.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.49_3bece693.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.52_6bc69bcd.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.51_4667a15c.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.51_1170a5d3.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.50_b4a0a81f.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.50_afa79a6a.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.50_727df8dd.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.50_46b86191.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.49_b2fc5212.jpg" alt="Foto" /></div>
+      <div class="carousel-item"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.49_8568b74f.jpg" alt="Foto" /></div>
+    </div>
+  </div>
+
+  <button id="botao-confirmar">Confirmar Presença</button>
+
+  <div id="convite">
+    <p>Chegar aos 25 anos é olhar para trás com gratidão por cada passo dado e, ao mesmo tempo, enxergar à frente um mundo cheio de novas possibilidades.</p>
+
+    <p>É celebrar cada sorriso, cada aprendizado e cada pessoa que fez parte dessa caminhada tão especial.</p>
+
+    <p>E nada faria mais sentido do que viver este momento ao lado de quem torna minha vida mais feliz: <strong>você</strong>! 💛</p>
+
+    <p>🎉 Venha comemorar comigo meus 25 anos!<br>
+    Será um dia para brindar à vida, às amizades e aos sonhos!</p>
+
+    <p>
+      📅 <strong>Data:</strong> 23/08/2025<br>
+      📍 <strong>Local:</strong> Chácara do Frangão, Sentido ao Sampaio<br>
+      ⏰ <strong>Hora:</strong> 16:00
+    </p>
+  </div>
+
+  <script>
+    const carousel = document.getElementById('carousel');
+    const botao = document.getElementById('botao-confirmar');
+    const convite = document.getElementById('convite');
+
+    let currentIndex = 0;
+    const itemWidth = 270;
+    const totalOriginal = 13;
+
+    function passarCarrossel() {
+      currentIndex++;
+      carousel.style.transition = 'transform 0.8s ease-in-out';
+      carousel.style.transform = `translateX(-${currentIndex * itemWidth}px)`;
+
+      if (currentIndex === totalOriginal) {
+        setTimeout(() => {
+          carousel.style.transition = 'none';
+          carousel.style.transform = 'translateX(0)';
+          currentIndex = 0;
+        }, 850);
+      }
+    }
+
+    setInterval(passarCarrossel, 1600);
+
+    botao.addEventListener('click', () => {
+      convite.style.display = 'block';
+      convite.scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
